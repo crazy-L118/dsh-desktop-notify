@@ -53,11 +53,7 @@ Questions or suggestions? Feel free to reach out:
 
 - Email: crazy_l118@icloud.com
 
-## Sponsor
 
-If this plugin helped you, consider buying me a ham sausage for dinner 🌭
-
-![WeChat reward QR](assets/sponsor.jpg)
 
 ## Disclaimer
 
