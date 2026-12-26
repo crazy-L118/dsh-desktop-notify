@@ -53,11 +53,7 @@ dsh plugin --profile web rm dsh-desktop-notify
 
 - 邮箱：crazy_l118@icloud.com
 
-## 赞助
 
-如果这个插件对你有帮助，可以给我的晚餐加一根火腿肠 🌭
-
-![赞赏码](assets/sponsor.jpg)
 
 ## 声明
 
